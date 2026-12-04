@@ -1,30 +1,30 @@
 class Reviewonator < Formula
   desc "Local human-in-the-loop interface for AI code reviews on GitHub and GitLab"
   homepage "https://github.com/johniak/reviewonator"
-  version "0.15.1"
+  version "0.15.2"
   license "MIT"
 
   depends_on "gh"
 
   on_macos do
     on_arm do
-      url "https://github.com/johniak/reviewonator/releases/download/v0.15.1/reviewonator-darwin-arm64.tar.gz"
-      sha256 "54f1f99edf55aba7ac59fba78cd980564ec11575a8c63d83bb91cdf5e0900c91"
+      url "https://github.com/johniak/reviewonator/releases/download/v0.15.2/reviewonator-darwin-arm64.tar.gz"
+      sha256 "86f657d1ea747e34f618e52d433aefd36e70012dcac87779f1bae18bfb70bef6"
     end
     on_intel do
-      url "https://github.com/johniak/reviewonator/releases/download/v0.15.1/reviewonator-darwin-x64.tar.gz"
-      sha256 "7bdbb6043e77eaaf9122e74ce597c8e27b6d613c9d3a8fd26a78022277c6a0d0"
+      url "https://github.com/johniak/reviewonator/releases/download/v0.15.2/reviewonator-darwin-x64.tar.gz"
+      sha256 "8db6f23b6ed2b8617c2810ddcd502d224fd936f4062368bdcb321aaa2b4d1216"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/johniak/reviewonator/releases/download/v0.15.1/reviewonator-linux-arm64.tar.gz"
-      sha256 "66db70898d6a9a71909cf2b64e27c098f8205818f44462098bfb00db100d520a"
+      url "https://github.com/johniak/reviewonator/releases/download/v0.15.2/reviewonator-linux-arm64.tar.gz"
+      sha256 "bedcd4f8528fa1f5823c1e683174613cbce083ccd3225a16e9e4aa0b42b1de79"
     end
     on_intel do
-      url "https://github.com/johniak/reviewonator/releases/download/v0.15.1/reviewonator-linux-x64.tar.gz"
-      sha256 "4cedc3a804cc2f422228cb61d4b7d4e212966b222d8a3ab7a2dc6633b58bc81e"
+      url "https://github.com/johniak/reviewonator/releases/download/v0.15.2/reviewonator-linux-x64.tar.gz"
+      sha256 "5242b65e803b954309bc4e6974fbf7db9bc08eff87752b265f37e823dfb074c0"
     end
   end
 
